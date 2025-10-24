@@ -1,12 +1,23 @@
-.tit {
+.tit,
+.ti {
 
 
     color: red
 }
 
 
+
+
+
 .nig .nie {
 
 
     color: blue
+}
+
+
+.nig {
+
+
+    color: purple
 }
